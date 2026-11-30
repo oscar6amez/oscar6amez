@@ -55,4 +55,4 @@ Open to conversations about embedded, avionics, safety-critical software, and te
 Optional: uncomment once you have public repos worth showing.
 
 ## 📊 GitHub Stats
-![Oscar's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&hide_border=true)
+![Oscar's GitHub stats](https://github-readme-stats.vercel.app/api?username=oscar6amez&show_icons=true&hide_border=true)
